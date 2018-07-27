@@ -8,7 +8,7 @@ scrolling in the devtools style editor on Mac
 http://www.bbc.com/capital/story/20160914-the-man-behind-the-million-dollar-homepage
 https://marmalead.com search results destroys regular Firefox
 https://kangax.github.io/compat-table/esnext/
-
+https://gsmareana.com
 
 Demo:
 tab switch all the tabs vs. chrome shows well
