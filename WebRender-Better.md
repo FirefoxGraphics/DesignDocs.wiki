@@ -9,6 +9,8 @@ http://www.bbc.com/capital/story/20160914-the-man-behind-the-million-dollar-home
 https://marmalead.com search results destroys regular Firefox
 https://kangax.github.io/compat-table/esnext/
 https://gsmareana.com
+https://bholley.net/blog/latest/
+https://www.outvote.io/ (scrolling jank)
 
 Demo:
 tab switch all the tabs vs. chrome shows well
