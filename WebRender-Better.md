@@ -18,6 +18,8 @@ tab switch all the tabs vs. chrome shows well
 
 https://www.w3.org/TR/html5/single-page ?
 
+https://codepen.io/ivorjetski/pen/xMJoYO (resizing is much better than Chrome)
+
 
 Things webrender fixes, meta bug https://bugzilla.mozilla.org/show_bug.cgi?id=1464426
 ```
