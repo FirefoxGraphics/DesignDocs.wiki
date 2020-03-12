@@ -22,6 +22,7 @@ https://www.notebookcheck.net/Computer-Games-on-Laptop-Graphics-Cards.13849.0.ht
 https://www.w3.org/TR/html5/single-page ?
 
 https://codepen.io/ivorjetski/pen/xMJoYO (resizing is much better than Chrome)
+https://codepen.io/ivorjetski/pen/xxGYWQG
 
 
 Things webrender fixes, meta bug https://bugzilla.mozilla.org/show_bug.cgi?id=1464426
